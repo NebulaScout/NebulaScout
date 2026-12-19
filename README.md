@@ -5,18 +5,29 @@
 -->
 
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=300&section=header&text=Richard%20Kabi&fontSize=70&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Software%20Development%20%7C%20DevOps%20%7C%20IT%20Solutions&descAlignY=55&descAlign=50" width="100%"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=170&section=header&color=0:0D1B2A,100:0E7490&text=Richard%20Kabi&fontColor=E6EDF3&fontSize=52&fontAlignY=36&desc=Software%20Developer%20%C2%B7%20DevOps%20%26%20Infrastructure%20%C2%B7%20IT%20Support&descSize=16&descAlignY=58" width="100%" alt="Richard Kabi: Software Developer, DevOps and Infrastructure, IT Support" />
 
-<a href="#featured-projects">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=1400&color=22D3EE&center=true&vCenter=true&width=560&height=32&lines=Building+full-stack+apps+with+Django+%26+Next.js;Automating+deployments+with+Docker%2C+Jenkins+%26+Terraform;Fixing+what+breaks%3A+code%2C+servers+or+hardware" alt="Building full-stack apps with Django and Next.js. Automating deployments with Docker, Jenkins and Terraform. Fixing what breaks: code, servers or hardware." />
-</a>
+  <!-- Typing Animation -->
+  <a href="#featured-projects">
+    <img
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=1400&color=22D3EE&center=true&vCenter=true&width=800&height=45&lines=Building+full-stack+apps+with+Django+%26+Next.js;Automating+deployments+with+Docker%2C+Jenkins+%26+Terraform;Fixing+what+breaks%3A+code%2C+servers+or+hardware"
+      alt="Building applications, automating infrastructure and solving technical problems."
+    />
+  </a>
 
-**Building software, automating infrastructure, and solving real-world technology problems.**
+  <p>
+    <strong>Building software, automating infrastructure, and solving real-world technology problems.</strong>
+  </p>
 
-📍 Nairobi, Kenya &nbsp;·&nbsp; 💼 Software Engineer &nbsp;·&nbsp; 📫 [kabirichard27@gmail.com](mailto:kabirichard27@gmail.com)
+  <p>
+    📍 Nairobi, Kenya &nbsp;·&nbsp;
+    💼 Software Engineer &nbsp;·&nbsp;
+    📫 <a href="mailto:kabirichard27@gmail.com">Get in touch</a>
+  </p>
 
 </div>
+
 
 ---
 
